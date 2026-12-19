@@ -4,7 +4,8 @@ const canonicalHost = "valentyna-rokun.com";
 // unknown paths and assets: these must still be handled by the asset binding.
 const pagePaths = [
   "/", "/services/", "/services/individual/", "/services/teen/",
-  "/services/couple/", "/services/family/", "/services/zhinoche-kolo/"
+  "/services/couple/", "/services/family/", "/services/zhinoche-kolo/",
+  "/glossary/", "/glossary/tryvoha/", "/glossary/panichna-ataka/", "/glossary/depresyvnyi-stan/", "/glossary/emotsiine-vyhorannia/", "/glossary/osobysti-mezhi/", "/glossary/samootsinka/", "/glossary/emotsiina-rehuliatsiia/", "/glossary/simeinyi-konflikt/", "/glossary/separatsiia-pidlitka/", "/glossary/pozytyvna-psykhoterapiia/"
 ];
 const canonicalPaths = new Map(pagePaths.flatMap((path) => [
   [path + "index.html", path],
