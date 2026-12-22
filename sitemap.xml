@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://valentyna-rokun.com/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
       <image:loc>https://valentyna-rokun.com/assets/valentina-portrait-v3.webp</image:loc>
     </image:image>
@@ -10,7 +10,7 @@
       <image:loc>https://valentyna-rokun.com/assets/zhinoche-kolo-ihrove-pole.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://valentyna-rokun.com/assets/valentina-about-v2.webp</image:loc>
+      <image:loc>https://valentyna-rokun.com/assets/valentyna-rokun-zhinoche-kolo.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -62,9 +62,9 @@
   </url>
   <url>
     <loc>https://valentyna-rokun.com/services/zhinoche-kolo/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://valentyna-rokun.com/assets/valentyna-rokun-zhinoche-kolo.webp</image:loc>
+      <image:loc>https://valentyna-rokun.com/assets/valentina-about-v2.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://valentyna-rokun.com/assets/zhinoche-kolo-ihrove-pole.webp</image:loc>
@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://valentyna-rokun.com/glossary/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://valentyna-rokun.com/glossary/tryvoha/</loc>
@@ -96,7 +96,7 @@
   </url>
   <url>
     <loc>https://valentyna-rokun.com/glossary/samootsinka/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://valentyna-rokun.com/glossary/emotsiina-rehuliatsiia/</loc>
@@ -113,5 +113,10 @@
   <url>
     <loc>https://valentyna-rokun.com/glossary/pozytyvna-psykhoterapiia/</loc>
     <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://valentyna-rokun.com/assets/pro-samootsinku/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://valentyna-rokun.com/assets/pro-samootsinku/diamond-side.webp</image:loc></image:image>
   </url>
 </urlset>

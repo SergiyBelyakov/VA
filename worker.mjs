@@ -5,7 +5,7 @@ const canonicalHost = "valentyna-rokun.com";
 const pagePaths = [
   "/", "/services/", "/services/individual/", "/services/teen/",
   "/services/couple/", "/services/family/", "/services/zhinoche-kolo/",
-  "/glossary/", "/glossary/tryvoha/", "/glossary/panichna-ataka/", "/glossary/depresyvnyi-stan/", "/glossary/emotsiine-vyhorannia/", "/glossary/osobysti-mezhi/", "/glossary/samootsinka/", "/glossary/emotsiina-rehuliatsiia/", "/glossary/simeinyi-konflikt/", "/glossary/separatsiia-pidlitka/", "/glossary/pozytyvna-psykhoterapiia/"
+  "/glossary/", "/glossary/tryvoha/", "/glossary/panichna-ataka/", "/glossary/depresyvnyi-stan/", "/glossary/emotsiine-vyhorannia/", "/glossary/osobysti-mezhi/", "/glossary/samootsinka/", "/glossary/emotsiina-rehuliatsiia/", "/glossary/simeinyi-konflikt/", "/glossary/separatsiia-pidlitka/", "/glossary/pozytyvna-psykhoterapiia/", "/assets/pro-samootsinku/"
 ];
 const canonicalPaths = new Map(pagePaths.flatMap((path) => [
   [path + "index.html", path],
