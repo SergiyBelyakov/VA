@@ -7,7 +7,9 @@ const pagePaths = [
   "/services/couple/", "/services/family/", "/services/zhinoche-kolo/",
   "/glossary/", "/glossary/tryvoha/", "/glossary/panichna-ataka/", "/glossary/depresyvnyi-stan/", "/glossary/emotsiine-vyhorannia/", "/glossary/osobysti-mezhi/", "/glossary/samootsinka/", "/glossary/emotsiina-rehuliatsiia/", "/glossary/simeinyi-konflikt/", "/glossary/separatsiia-pidlitka/", "/glossary/pozytyvna-psykhoterapiia/", "/assets/pro-samootsinku/"
 ];
-const canonicalPaths = new Map(pagePaths.flatMap((path) => [
+// Standalone previews support the same redirects but stay out of the sitemap.
+const previewPaths = ["/pro-psykholohichni-kordony/"];
+const canonicalPaths = new Map([...pagePaths, ...previewPaths].flatMap((path) => [
   [path + "index.html", path],
   ...(path === "/" ? [] : [[path.slice(0, -1), path]])
 ]));
