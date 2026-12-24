@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://valentyna-rokun.com/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://valentyna-rokun.com/assets/valentina-portrait-v3.webp</image:loc>
     </image:image>
@@ -123,5 +123,10 @@
     <loc>https://valentyna-rokun.com/pro-psykholohichni-kordony/</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image><image:loc>https://valentyna-rokun.com/pro-psykholohichni-kordony/garden.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://valentyna-rokun.com/chomu-nemaie-sviatkovoho-nastroiu/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://valentyna-rokun.com/chomu-nemaie-sviatkovoho-nastroiu/candle.webp</image:loc></image:image>
   </url>
 </urlset>
